@@ -1,0 +1,61 @@
+{
+    "name": "Logr",
+    "tagline": "Your personal beer journal.",
+    "urls": {
+        "website": "https://logr.beer",
+        "pub": "https://pub.logr.beer",
+        "demo": "https://demo.logr.beer",
+        "github": "https://github.com/logr-beer"
+    },
+    "colors": {
+        "primary": {
+            "name": "Amber",
+            "tailwind": "amber-500",
+            "hex": "#f59e0b",
+            "rgb": [245, 158, 11]
+        },
+        "primary-hover": {
+            "tailwind": "amber-400",
+            "hex": "#fbbf24"
+        },
+        "primary-dark": {
+            "tailwind": "amber-700",
+            "hex": "#b45309"
+        },
+        "discord": {
+            "name": "Blurple",
+            "hex": "#5865F2",
+            "hover": "#4752C4"
+        },
+        "success": {
+            "tailwind": "emerald-500",
+            "hex": "#10b981"
+        },
+        "background": {
+            "light": "#f9fafb",
+            "dark": "#000000",
+            "tailwind-light": "gray-50",
+            "tailwind-dark": "black"
+        },
+        "text": {
+            "light": "black/80",
+            "dark": "white/80",
+            "secondary-light": "black/60",
+            "secondary-dark": "white/60",
+            "muted-light": "black/40",
+            "muted-dark": "white/40"
+        }
+    },
+    "typography": {
+        "font-family": "Figtree",
+        "font-url": "https://fonts.bunny.net/css?family=figtree:400,500,600,700",
+        "font-provider": "fonts.bunny.net",
+        "tailwind-theme": {
+            "--font-sans": "'Figtree', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'"
+        }
+    },
+    "favicon": {
+        "type": "image/svg+xml",
+        "file": "assets/favicon.svg"
+    }
+}

@@ -1,0 +1,97 @@
+/*
+ * Logr Animated Beer Glass — CSS
+ *
+ * Include this in your page or layout. The animations are triggered
+ * by the parent having a "group" class (Tailwind's group-hover pattern).
+ *
+ * For Blade templates using @keyframes, escape the @ with @@:
+ *   @@keyframes bubble-rise-1 { ... }
+ *
+ * For standalone HTML/CSS or Vite-bundled CSS, use single @:
+ *   @keyframes bubble-rise-1 { ... }
+ */
+
+/* Beer pour animation — glass fills from bottom on hover */
+.beer-reveal {
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 0.15s ease-out;
+}
+.group:hover .beer-reveal {
+    clip-path: inset(0 0 0 0);
+    transition-duration: 0.5s;
+}
+
+/* Fill line fades as beer pours in */
+.glass-line {
+    transition: opacity 0.15s ease-out;
+}
+.group:hover .glass-line {
+    opacity: 0;
+    transition-duration: 0.5s;
+}
+
+/* Bubbles — hidden until hover, then rise with gentle sway */
+.bubble {
+    opacity: 0;
+    fill: rgba(255, 255, 255, 0.3);
+}
+.group:hover .bubble {
+    animation: bubble-rise-1 2s ease-in infinite;
+}
+.group:hover .bubble-2 {
+    animation: bubble-rise-2 2.3s ease-in infinite;
+    animation-delay: 0.3s;
+}
+.group:hover .bubble-3 {
+    animation: bubble-rise-3 1.8s ease-in infinite;
+    animation-delay: 0.6s;
+}
+
+@keyframes bubble-rise-1 {
+    0%   { opacity: 0; transform: translate(0, 0); }
+    10%  { opacity: 1; }
+    25%  { transform: translate(0.6px, -3px); }
+    50%  { transform: translate(-0.4px, -6px); }
+    75%  { transform: translate(0.5px, -9px); opacity: 1; }
+    100% { transform: translate(-0.2px, -12px); opacity: 0; }
+}
+
+@keyframes bubble-rise-2 {
+    0%   { opacity: 0; transform: translate(0, 0); }
+    10%  { opacity: 1; }
+    25%  { transform: translate(-0.7px, -2.5px); }
+    50%  { transform: translate(0.5px, -5.5px); }
+    75%  { transform: translate(-0.3px, -8.5px); opacity: 1; }
+    100% { transform: translate(0.6px, -11px); opacity: 0; }
+}
+
+@keyframes bubble-rise-3 {
+    0%   { opacity: 0; transform: translate(0, 0); }
+    10%  { opacity: 1; }
+    25%  { transform: translate(0.3px, -3.5px); }
+    50%  { transform: translate(-0.6px, -6.5px); }
+    75%  { transform: translate(0.4px, -9.5px); opacity: 1; }
+    100% { transform: translate(-0.5px, -12.5px); opacity: 0; }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .beer-reveal {
+        transition: none;
+        clip-path: inset(0 0 0 0);
+    }
+    .group:hover .beer-reveal {
+        transition: none;
+    }
+    .glass-line {
+        transition: none;
+    }
+    .group:hover .glass-line {
+        transition: none;
+    }
+    .bubble,
+    .bubble-2,
+    .bubble-3 {
+        display: none;
+    }
+}
