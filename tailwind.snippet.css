@@ -8,17 +8,39 @@
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
 
+/* Enable class-based dark mode for manual toggle support */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /*
  * Standard body classes:
- *   antialiased font-[Figtree] bg-gray-50 dark:bg-black text-black/80 dark:text-white/80 min-h-screen
+ *   antialiased font-[Figtree] bg-gray-50 dark:bg-gray-900 text-gray-700 dark:text-gray-300 min-h-screen
+ *
+ * === Color tokens (WCAG AA compliant) ===
+ *
+ * Headings:       text-gray-900 dark:text-gray-100
+ * Body text:      text-gray-700 dark:text-gray-300
+ * Secondary:      text-gray-600 dark:text-gray-400
+ * Muted:          text-gray-500 dark:text-gray-400
+ * Placeholders:   placeholder:text-gray-400 (exempt from contrast)
+ * Nav links:      text-gray-700 dark:text-gray-400 hover:text-amber-500
+ * Stat numbers:   text-amber-500 (large/bold text — 3:1 minimum for AA)
  *
  * Primary accent: amber-500 (#f59e0b)
- * Primary hover: amber-400 (#fbbf24)
- * CTA buttons: bg-amber-500 hover:bg-amber-400 text-white rounded-md
- * Links: text-amber-500 hover:text-amber-400 transition
- * Secondary text: text-black/60 dark:text-white/60
- * Muted text: text-black/40 dark:text-white/40
- * Borders: border-black/10 dark:border-white/10
- * Cards: rounded-xl border border-black/10 dark:border-white/10 px-5 py-5
- * Discord CTA: bg-[#5865F2] hover:bg-[#4752C4]
+ * Primary hover:  amber-400 (#fbbf24)
+ *
+ * === Component tokens ===
+ *
+ * CTA buttons:    bg-amber-500 hover:bg-amber-400 text-white rounded-md
+ * Links:          text-amber-500 hover:text-amber-400 transition
+ * Borders:        border-gray-200 dark:border-gray-800
+ * Cards:          rounded-xl border border-gray-200 dark:border-gray-800 px-5 py-5
+ * Elevated cards: rounded-xl bg-white dark:bg-gray-800 shadow-sm ring-1 ring-gray-200 dark:ring-gray-800
+ * Discord CTA:    bg-[#5865F2] hover:bg-[#4752C4]
+ *
+ * === A11y: DO NOT USE ===
+ *
+ * text-gray-400 on light bg (2.9:1 — fails AA)
+ * text-gray-300 on light bg (2.1:1 — fails AA)
+ * dark:text-gray-600 (2.5:1 on gray-900 — fails AA)
+ * dark:text-gray-500 without light pair (use dark:text-gray-400)
  */

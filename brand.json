@@ -33,17 +33,17 @@
         },
         "background": {
             "light": "#f9fafb",
-            "dark": "#000000",
+            "dark": "#111827",
             "tailwind-light": "gray-50",
-            "tailwind-dark": "black"
+            "tailwind-dark": "gray-900"
         },
         "text": {
-            "light": "black/80",
-            "dark": "white/80",
-            "secondary-light": "black/60",
-            "secondary-dark": "white/60",
-            "muted-light": "black/40",
-            "muted-dark": "white/40"
+            "light": "gray-700",
+            "dark": "gray-300",
+            "secondary-light": "gray-600",
+            "secondary-dark": "gray-400",
+            "muted-light": "gray-500",
+            "muted-dark": "gray-500"
         }
     },
     "typography": {
