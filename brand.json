@@ -31,6 +31,16 @@
             "tailwind": "emerald-500",
             "hex": "#10b981"
         },
+        "danger": {
+            "name": "Dusty Brick",
+            "hex": "#B85C5C",
+            "rgb": [184, 92, 92]
+        },
+        "warning": {
+            "name": "Burnt Amber",
+            "hex": "#C48A3F",
+            "rgb": [196, 138, 63]
+        },
         "background": {
             "light": "#f9fafb",
             "dark": "#111827",
